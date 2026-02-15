@@ -1,0 +1,152 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.container {
+    width: 1240px;
+    margin: 0 auto;
+}
+
+.browse1 {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 20px;
+    font-size: 48px;
+}
+
+.bg {
+    background-color: #F0F0F0;
+    border-radius: 4px;
+}
+
+.browse__casual {
+    border-radius: 20px;
+    z-index: 1;
+}
+
+.browse__casual2 {
+    font-size: 36px;
+    font-family: Satoshi;
+    position: absolute;
+    top: 155px;
+    left: 150px;
+}
+
+.browse__formal {
+    border-radius: 20px;
+    z-index: 1;
+}
+
+.browse__casual3 {
+    position: absolute;
+    font-size: 36px;
+    top: 155px;
+    left: 600px;
+}
+
+.browse__party {
+    border-radius: 20px;
+    z-index: 1;
+    width: 600px;
+    margin-left: -150px;
+}
+
+.browse__casual4 {
+    position: absolute;
+    font-size: 36px;
+    top: 490px;
+    left: 150px;
+}
+
+
+.browse__clothes {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-top: 64px;
+}
+
+.browse__gym {
+    border-radius: 20px;
+    z-index: 1;
+    width: 350px;
+}
+
+.browse__casual5 {
+    position: absolute;
+    font-size: 36px;
+    top: 490px;
+    left: 760px;
+}
+
+
+
+.comments__wrapper {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 50px;
+    font-size: 48px;
+}
+
+.comments__img {
+    width: 138px;
+    margin: 8px 12px;
+    margin-bottom: 1px;
+}
+
+.comments__sarah {
+    font-size: 20px;
+}
+
+.commetns__veryfyred {
+    width: 24px;
+}
+
+.comments__sarahvery {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding-left: 12px;
+    padding-bottom: 1px;
+    padding-right: 25px;
+}
+
+.comments__blown {
+    font-family: 'Satoshi';
+    font-weight: 400;
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.6);
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 10px;
+}
+
+.comments__card {
+    border: 1px solid rgb(172, 171, 171);
+    width: 400px;
+    border-radius: 5px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.comments__cards {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.comments__arrow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.comments__arrow2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
